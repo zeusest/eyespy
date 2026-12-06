@@ -1,0 +1,6 @@
+{
+  "name": "Eye Spy",
+  "description": "Detect and outline hidden pareidolia faces in everyday inanimate objects using your mobile camera or uploaded photos, then save and share custom specimen cards.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
